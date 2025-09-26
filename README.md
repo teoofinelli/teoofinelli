@@ -24,12 +24,6 @@
 
 ---
 
-## 📈 GitHub Stats
-![Teo's GitHub stats](https://github-readme-stats.vercel.app/api?username=TeoFinelli&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TeoFinelli&layout=compact&theme=tokyonight)
-
----
 
 ## 🌐 Conectemos
 - 💼 [LinkedIn](https://www.linkedin.com/in/teo-finelli/)  
